@@ -1,0 +1,11 @@
+# Archivos generados al compilar
+bin/
+lib/
+*.o
+*.a
+*.exe
+
+# Accesos directos y archivos de Windows
+*.lnk
+desktop.ini
+Thumbs.db
